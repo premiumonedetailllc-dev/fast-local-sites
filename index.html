@@ -4,43 +4,119 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fast Local Sites | Websites for local businesses, live in 48 hours</title>
+<meta name="description" content="Mobile-first websites for local businesses in the Charlotte area and beyond. Tap-to-call, reviews, booking and quote forms. Live in 48 hours from $299.">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+*{box-sizing:border-box}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:#111827;background:#fafaf9}
 h1,h2,h3{font-family:Archivo,sans-serif;margin:0}
+a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .card{background:#fff;border:1px solid #e7e5e4;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
-.card:hover{border-color:#111827}
-.btn{display:inline-block;background:#111827;color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:600}
+a.card:hover{border-color:#111827}
+.btn{display:inline-block;background:#111827;color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:600;text-align:center}
+.btn.alt{background:#fff;color:#111827;border:1.5px solid #111827}
+.btn.go{background:#16a34a}
+.pill{display:inline-block;background:#ecfdf5;color:#166534;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.nav{display:flex;justify-content:space-between;align-items:center;padding-top:20px;gap:12px}
+.nav a.btn{padding:10px 16px;font-size:15px}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:8px;color:#44403c}
+.ticks li:before{content:"✓ ";color:#16a34a;font-weight:700}
+.step{font-family:Archivo;font-size:28px;color:#16a34a}
+details{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:16px 18px}
+summary{font-weight:600;cursor:pointer}
+details p{color:#44403c;line-height:1.6;margin:10px 0 0}
+.popular{border:2px solid #16a34a;position:relative}
+.popular .tag{position:absolute;top:-12px;right:18px;background:#16a34a;color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#111827;color:#fff;padding:12px 16px;display:none;gap:10px;justify-content:center;align-items:center;z-index:9}
+.sticky a{background:#16a34a;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600}
+@media(max-width:700px){h1{font-size:38px!important}.sticky{display:flex}body{padding-bottom:64px}.nav .hide-sm{display:none}}
 </style>
 </head>
 <body>
-<header class="wrap" style="padding-top:24px;font-family:Archivo,sans-serif;font-weight:800;font-size:22px">Fast Local Sites</header>
-<section class="wrap" style="padding-top:48px;padding-bottom:56px;display:flex;flex-direction:column;gap:18px;max-width:820px;margin-left:auto;margin-right:auto">
+<header class="wrap nav">
+  <span style="font-family:Archivo,sans-serif;font-weight:800;font-size:22px">Fast Local Sites</span>
+  <span style="display:flex;gap:10px"><a class="btn alt hide-sm" href="#demos">See demos</a><a class="btn go" href="#free-sample">Get a free sample</a></span>
+</header>
+
+<section class="wrap" style="padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:18px;max-width:840px;margin-left:auto;margin-right:auto">
+  <span class="pill">Local · Matthews, NC · Live in 48 hours</span>
   <h1 style="font-size:52px;line-height:1.05">A website that makes your phone ring. Live in 48 hours.</h1>
-  <p style="font-size:19px;line-height:1.6;color:#44403c;margin:0">Mobile-first sites for local service businesses: tap-to-call, your reviews up front, booking and quote forms. Hosting and edits included. No long contracts.</p>
+  <p style="font-size:19px;line-height:1.6;color:#44403c;margin:0">Mobile-first sites for local businesses: tap-to-call, your reviews up front, booking and quote forms. Hosting and edits included. No long contracts.</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn go" href="#free-sample">Get a free sample of my site</a>
+    <a class="btn alt" href="#pricing">See pricing ($299)</a>
+  </div>
+  <p style="margin:0;color:#57534e;font-size:15px">Free sample first. You only pay if you want it live.</p>
+</section>
+
+<section class="wrap" style="padding-bottom:56px">
+  <div class="grid">
+    <div class="card"><h3>📞 More calls</h3><span style="color:#57534e">A big tap-to-call button on every phone, so customers reach you in one tap.</span></div>
+    <div class="card"><h3>⭐ Trust at a glance</h3><span style="color:#57534e">Your best reviews, photos and service area right at the top.</span></div>
+    <div class="card"><h3>🗓️ Bookings and quotes</h3><span style="color:#57534e">Customers book or request a quote from the site, even after hours.</span></div>
+    <div class="card"><h3>🔎 Found on Google</h3><span style="color:#57534e">Clean, fast pages built so Google can show you for local searches.</span></div>
+  </div>
+</section>
+
+<section id="demos" class="wrap" style="padding-bottom:56px;display:flex;flex-direction:column;gap:20px">
+  <h2 style="font-size:30px">See a demo for your kind of business</h2>
+  <div class="grid">
+    <a class="card" href="plumber.html"><h3>Home services</h3><span style="color:#57534e">Plumbing, HVAC, roofing, landscaping, cleaning</span><span style="font-weight:600">View demo →</span></a>
+    <a class="card" href="detailing.html"><h3>Auto detailing</h3><span style="color:#57534e">Mobile detailing, car wash, tint</span><span style="font-weight:600">View demo →</span></a>
+    <a class="card" href="salon.html"><h3>Salons &amp; beauty</h3><span style="color:#57534e">Hair, barbers, nails, lashes, spas</span><span style="font-weight:600">View demo →</span></a>
+    <a class="card" href="cafe.html"><h3>Cafés &amp; restaurants</h3><span style="color:#57534e">Menus, pickup orders, catering, bakeries</span><span style="font-weight:600">View demo →</span></a>
+  </div>
 </section>
 
 <section class="wrap" style="padding-bottom:56px;display:flex;flex-direction:column;gap:20px">
-  <h2 style="font-size:30px">See a demo for your kind of business</h2>
+  <h2 style="font-size:30px">How it works</h2>
   <div class="grid">
-    <a class="card" href="plumber.html"><h3>Home services</h3><span style="color:#57534e">Plumbing, HVAC, roofing, landscaping</span><span style="font-weight:600">View demo →</span></a>
-    <a class="card" href="detailing.html"><h3>Auto detailing</h3><span style="color:#57534e">Mobile detailing, car wash, tint</span><span style="font-weight:600">View demo →</span></a>
-    <a class="card" href="salon.html"><h3>Salons &amp; beauty</h3><span style="color:#57534e">Hair, barbers, nails, spas</span><span style="font-weight:600">View demo →</span></a>
-    <a class="card" href="cafe.html"><h3>Cafés &amp; restaurants</h3><span style="color:#57534e">Menus, pickup orders, catering</span><span style="font-weight:600">View demo →</span></a>
+    <div class="card"><span class="step">1</span><h3>Tell me about your business</h3><span style="color:#57534e">Send your business name and a link to your Facebook, Google or Instagram page. That's it.</span></div>
+    <div class="card"><span class="step">2</span><h3>Get a free sample</h3><span style="color:#57534e">I build a sample homepage with your name, services and photos so you can see it on your phone.</span></div>
+    <div class="card"><span class="step">3</span><h3>Go live in 48 hours</h3><span style="color:#57534e">Like it? Pick a plan below and your site goes live within 48 hours of payment.</span></div>
   </div>
 </section>
 
-<section class="wrap" style="padding-bottom:72px;display:flex;flex-direction:column;gap:20px">
+<section id="pricing" class="wrap" style="padding-bottom:56px;display:flex;flex-direction:column;gap:20px">
   <h2 style="font-size:30px">Simple pricing</h2>
   <div class="grid">
-    <div class="card"><h3>Starter</h3><span style="font-size:34px;font-weight:800;font-family:Archivo">$299 <span style="font-size:16px;font-weight:500;font-family:Inter">setup</span></span><span>+ $49/month</span><span style="color:#57534e">1-page site, tap-to-call, reviews, hosting and small edits included.</span><a class="btn" href="https://buy.stripe.com/28E28sc4S9lDgmGfDtdMI01" style="align-self:flex-start;margin-top:6px">Get started</a></div>
-    <div class="card"><h3>Pro</h3><span style="font-size:34px;font-weight:800;font-family:Archivo">$499 <span style="font-size:16px;font-weight:500;font-family:Inter">setup</span></span><span>+ $79/month</span><span style="color:#57534e">3–5 pages, booking or quote form, Google profile setup, monthly updates.</span><a class="btn" href="https://buy.stripe.com/eVq7sM0ma69rfiCgHxdMI02" style="align-self:flex-start;margin-top:6px">Get started</a></div>
+    <div class="card popular"><span class="tag">MOST POPULAR</span><h3>Starter</h3><span style="font-size:34px;font-weight:800;font-family:Archivo">$299 <span style="font-size:16px;font-weight:500;font-family:Inter">setup</span></span><span>+ $49/month</span>
+      <ul class="ticks"><li>1-page mobile site</li><li>Tap-to-call and directions</li><li>Your reviews and photos</li><li>Hosting and small edits included</li><li>Live in 48 hours</li></ul>
+      <a class="btn go" href="https://buy.stripe.com/28E28sc4S9lDgmGfDtdMI01" style="margin-top:8px">Get started with Starter</a></div>
+    <div class="card"><h3>Pro</h3><span style="font-size:34px;font-weight:800;font-family:Archivo">$499 <span style="font-size:16px;font-weight:500;font-family:Inter">setup</span></span><span>+ $79/month</span>
+      <ul class="ticks"><li>3–5 pages</li><li>Booking or quote form</li><li>Google Business Profile setup</li><li>Monthly updates</li><li>Hosting included</li></ul>
+      <a class="btn" href="https://buy.stripe.com/eVq7sM0ma69rfiCgHxdMI02" style="margin-top:8px">Get started with Pro</a></div>
   </div>
-  <p style="color:#57534e;margin:0">Most agencies charge $1,000–$4,000 up front. Cancel the monthly plan anytime.</p>
+  <p style="color:#57534e;margin:0">Most agencies charge $1,000–$4,000 up front. Cancel the monthly plan anytime. Secure checkout by Stripe.</p>
 </section>
 
-<footer class="wrap" style="padding-bottom:40px;color:#78716c;font-size:14px">Fast Local Sites · Matthews, NC · Questions? Reply to the email you received from us.</footer>
+<section id="free-sample" class="wrap" style="padding-bottom:56px">
+  <div class="card" style="background:#111827;color:#fff;border:none;gap:14px">
+    <h2 style="font-size:30px">Want to see yours first? Get a free sample.</h2>
+    <p style="margin:0;color:#d6d3d1;line-height:1.6">Email me your business name and your Facebook, Google or Instagram link. I'll send back a free sample homepage, usually within a day. No payment, no obligation.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn go" href="mailto:premiumonedetailllc@gmail.com?subject=Free%20website%20sample%20for%20my%20business&amp;body=Business%20name%3A%20%0ATown%3A%20%0ALink%20to%20my%20Facebook%2C%20Google%20or%20Instagram%20page%3A%20%0ABest%20phone%20number%3A%20">Email me for a free sample</a>
+      <a class="btn alt" style="background:transparent;color:#fff;border-color:#fff" href="#pricing">I'm ready, see plans</a>
+    </div>
+    <span style="color:#a8a29e;font-size:14px">premiumonedetailllc@gmail.com</span>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:64px;display:flex;flex-direction:column;gap:12px;max-width:840px">
+  <h2 style="font-size:30px;margin-bottom:8px">Questions</h2>
+  <details><summary>What do I need to give you?</summary><p>Your business name, phone number, services, service area and a few photos. Your Facebook or Google page usually has all of it, and I'll pull it from there.</p></details>
+  <details><summary>Do I own the website?</summary><p>Yes, the content and photos are yours. The monthly plan covers hosting, small edits and keeping it running.</p></details>
+  <details><summary>Can I cancel?</summary><p>Yes. The monthly plan can be cancelled anytime. There's no long contract.</p></details>
+  <details><summary>Can I use my own domain name?</summary><p>Yes. If you already own one, I'll connect it. If not, I can help you pick and set one up (the domain itself is usually about $12–20 a year).</p></details>
+  <details><summary>How fast is "48 hours"?</summary><p>Your site goes live within 48 hours after payment and once I have your info and photos.</p></details>
+</section>
+
+<footer class="wrap" style="padding-bottom:40px;color:#78716c;font-size:14px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between">
+  <span>Fast Local Sites · Matthews, NC</span>
+  <span><a href="mailto:premiumonedetailllc@gmail.com?subject=Website%20question">premiumonedetailllc@gmail.com</a></span>
+</footer>
+<div class="sticky"><span style="font-size:14px">Live in 48 hours · from $299</span><a href="#free-sample">Free sample</a></div>
 </body>
 </html>
